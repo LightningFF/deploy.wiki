@@ -13,9 +13,9 @@ Move from manually running Capistrano locally to automatically running it on mer
 7. On your project's Github repository, go to Settings -> Secrets -> New Repository Secret
     1. Set `SSH_KEY` as name
     2. Copy text from `github-actions` and paste into value
-8. Repeat process 6 again to store another key
+8. Repeat previous step to store another key
     1. Set `SSH_HOST` as name
     2. Set value to be the IP address of your server (i.e. 11.22.33.44)
 9. Push `deploy.yml` code to your repo.
 
-That's it! Now anytime you push changes to your main branch, capistrano is automatically run and deployed to your servers.
+That's it! Now anytime you push changes to your main branch, capistrano is automatically run and deploys code to your servers.
